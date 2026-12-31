@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- International Women's Day is a holiday in Mecklenburg-Vorpommern since 2023
+
 ## [1.0.0] - 2026-11-20
 
 This release isn't as special as the version number might imply - I just thought after 10 years it's about time :-)

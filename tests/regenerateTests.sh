@@ -68,7 +68,7 @@ tests/console test:generate DE-BY -y 1968 -y 2016
 tests/console test:generate DE-HB -y 2019
 tests/console test:generate DE-HE -y 2016
 tests/console test:generate DE-HH -y 2019
-tests/console test:generate DE-MV -y 2020
+tests/console test:generate DE-MV -y 2020 -y 2022 -y 2023
 tests/console test:generate DE-NI -y 2021
 tests/console test:generate DE-NW -y 2022
 tests/console test:generate DE-RP -y 2023

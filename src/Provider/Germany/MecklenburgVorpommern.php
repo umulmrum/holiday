@@ -24,6 +24,9 @@ class MecklenburgVorpommern extends Germany
     public function calculateHolidaysForYear(int $year): HolidayList
     {
         $holidays = parent::calculateHolidaysForYear($year);
+        if ($year >= 2023) {
+            $holidays->add($this->getInternationalWomensDay($year, HolidayType::DAY_OFF));
+        }
         $holidays->add($this->getReformationDay($year, HolidayType::DAY_OFF));
 
         return $holidays;
